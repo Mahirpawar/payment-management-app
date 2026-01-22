@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#0E1116"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- DELETE BUTTON (TOP RIGHT, FIXED) -->
+
+    <!-- TOP INFO SECTION -->
+
+    <ImageView
+        android:id="@+id/btnDeleteBuilding"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="16dp"
+        android:src="@android:drawable/ic_menu_delete"
+        android:tint="#E74C3C" />
+
+    <LinearLayout
+        android:id="@+id/layoutHeader"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_toStartOf="@id/btnDeleteBuilding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/txtBuildingName"
+            android:text="Building Name"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/txtExtraCharges"
+            android:text="Extra Remaining: ₹0"
+            android:textSize="18sp"
+            android:textColor="#FFA500"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/txtMonthlyAmc"
+            android:text="AMC Remaining: ₹0"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/txtTotalDue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="TOTAL PENDING: ₹0"
+            android:textColor="#E74C3C"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- ACTION BUTTONS -->
+    <LinearLayout
+        android:id="@+id/layoutActions"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:layout_below="@id/layoutHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/btnAddExtra"
+            android:text="ADD EXTRA CHARGE"
+            android:textSize="18sp"
+            android:backgroundTint="#1A7FE5"
+            android:textColor="#FFFFFF"
+            android:layout_width="match_parent"
+            android:layout_height="56dp" />
+
+        <Button
+            android:id="@+id/btnAddPayment"
+            android:text="ADD RECEIVED PAYMENT"
+            android:textSize="18sp"
+            android:backgroundTint="#27AE60"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="56dp" />
+    </LinearLayout>
+
+    <!-- SCROLLABLE HISTORY (SHIFTED UP) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerExtras"
+        android:layout_below="@id/layoutActions"
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingHorizontal="12dp"
+        android:clipToPadding="false" />
+
+</RelativeLayout>

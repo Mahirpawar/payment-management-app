@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#0E1116"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- MAIN CONTENT -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- EXPORT BUTTON -->
+        <Button
+            android:id="@+id/btnExportMaintenance"
+            android:text="EXPORT MONTH SUMMARY"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#1A7FE5"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"/>
+
+        <!-- TOTAL SET -->
+        <TextView
+            android:text="TOTAL MAINTENANCE SET"
+            android:textSize="18sp"
+            android:textColor="#AAAAAA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/txtTotalSet"
+            android:text="₹0"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- RECEIVED -->
+        <TextView
+            android:text="TOTAL RECEIVED"
+            android:textSize="18sp"
+            android:textColor="#27AE60"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/txtTotalReceived"
+            android:text="₹0"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#27AE60"
+            android:layout_marginBottom="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- PENDING -->
+        <TextView
+            android:text="TOTAL PENDING"
+            android:textSize="18sp"
+            android:textColor="#E74C3C"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/txtTotalPending"
+            android:text="₹0"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#E74C3C"
+            android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- BUILDING LIST -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerBuildings"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+    </LinearLayout>
+
+    <!-- ADD BUILDING FAB -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddBuilding"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="24dp"
+        android:backgroundTint="#1A7FE5"
+        android:contentDescription="Add Building"
+        android:src="@android:drawable/ic_input_add"/>
+</RelativeLayout>

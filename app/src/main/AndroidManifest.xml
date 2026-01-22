@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.speedelevator.payment">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Speed Elevator"
+        android:theme="@style/Theme.Material3.DayNight.NoActionBar">
+        <activity
+            android:name=".ui.maintenance.AddMaintenancePaymentActivity"
+            android:exported="false" />
+        <!-- LAUNCHER / DASHBOARD -->
+        <activity
+            android:name=".ui.dashboard.DashboardActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- LABOR MODULE -->
+        <activity android:name=".ui.labor.LaborListActivity" />
+        <activity android:name=".ui.labor.AddLaborActivity" />
+        <activity android:name=".ui.labor.LaborDetailActivity" />
+        <activity android:name=".ui.labor.AddPayoutActivity" /> <!-- MAINTENANCE MODULE -->
+        <activity android:name=".ui.maintenance.MaintenanceDashboardActivity" />
+        <activity android:name=".ui.maintenance.AddBuildingActivity" />
+        <activity android:name=".ui.maintenance.BuildingDetailActivity" />
+        <activity android:name=".ui.maintenance.AddExtraChargeActivity" />
+        <activity
+            android:name=".ui.maintenance.AddMaintenancePaymentActivity"
+            android:exported="false" />
+
+
+    </application>
+
+</manifest>
